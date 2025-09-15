@@ -13,3 +13,6 @@ patches:
 - path: storage-class.yaml
 - path: indexer-resources.yaml
 - path: wazuh-resources.yaml
+patchesStrategicMerge:
+  - patches/dashboard-nodeport.yaml
+
